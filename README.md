@@ -66,6 +66,7 @@ Seguir el siguiente formato:
 - [SII - Valores Económicos](https://zeus.sii.cl/admin/rss/sii_ind_rss.xml): RSS con valores diarios de dólar, UF y mensual de la UTM.
 - [Toolrail](https://toolrail.dev/es): API y MCP con UF, UTM, conversión UF/CLP, validación de RUT, días hábiles y feriados de Chile. Demo gratuita sin cuenta; uso de producción pagado por llamada (x402).
 - [API SII Chile - Webempresario](https://api-sii-chile.webempresario.com/documentacion/): Datos de más de 3.370.000 empresas chilenas por RUT desde el padrón del SII: razón social, actividades económicas, direcciones con coordenadas y vigencia. API REST en JSON y servidor MCP para Claude y ChatGPT. 25 consultas gratis al registrarse; luego paquetes prepago sin vencimiento.
+- [AllRatesToday - Banco Central de Chile](https://github.com/AllRates-Today/central-bank-of-chile-exchange-rate): API REST y cliente Node.js/TypeScript con el dólar observado y las paridades oficiales del Banco Central de Chile (unas 60 monedas) en JSON, con la fecha de publicación del Banco. Requiere API key; el histórico está en los planes de pago.
 
 ### Medios de Pago
 
