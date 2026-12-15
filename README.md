@@ -40,6 +40,7 @@ Seguir el siguiente formato:
 - [WS para gestión de toma de muestras](https://tomademuestras.apidocs.openagora.org/): Caso de uso: Implementación de ejemplo de conexión y consumo de APIs REST para seguimiento y trazabilidad de muestras para SARS-COV-2 del Ministerio de Salud. [Enlace](https://github.com/jdeloshoyos/api-covid-minsal)
 - [API REST del Congreso](http://congresorest.appspot.com/): Servicio Open Source y totalmente gratuito que mapea el contenido generado por el congreso para que desarrolladores puedan construir lo que deseen.
 - [Archivo Transmisiones Convención Constitucional](https://convencion.tv/api/media?limit=0): API del sitio de streaming de la Convención Constitucional. Se puede usar el parámetro `limit=0` para obtener todos los videos.
+- [Propilot API & MCP](https://propilot.ai/devs): API REST pública (OpenAPI) y servidor MCP Streamable HTTP (`https://propilot.ai/mcp`) con datos públicos estructurados de Chile y LatAm: empresas SII/RES, Diario Oficial, Bencina en Línea CNE, sueldos MiFuturo, Bonos PAD Fonasa, compras públicas ChileCompra, indicadores Banco Central y comparadores financieros CMF/SERNAC. Hasta 1.000 consultas diarias sin registro.
 
 
 ### Transporte
