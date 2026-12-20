@@ -36,6 +36,7 @@ Seguir el siguiente formato:
 - [FeriadosApp](https://www.feriadosapp.com/api/): API sin restricciones y costos, que contiene todos los feriados legales de Chile.
 - ~[Feriados legales de Chile](https://apis.digital.gob.cl/fl/): Esta Api te permitirá obtener los feriados legales de Chile.~ [DEPRECATED]
 - [Feriados Chile — API](https://feriados-cl.netlify.app/): Consulta feriados oficiales para Chile años 2026, 2027.
+- [Public Holidays API - Data and APIs](https://dataandapis.com/es/apis/public-holidays): Feriados legales de Chile de 2020 a 2028, incluidos los regionales (como el 7 de junio en Arica y Parinacota), y fines de semana largos por año. También cubre otros países y territorios, 204 en total. Requiere API key; plan gratuito de 500 tokens al mes sin tarjeta.
 - [Turnos de Farmacia](http://datos.gob.cl/dataset/farmacias-en-chile): URL para obtener en formato JSON el listado de farmacias del país y sus turnos nocturnos legales, directamente desde FARMANET del Ministerio de Salud.
 - [WS para gestión de toma de muestras](https://tomademuestras.apidocs.openagora.org/): Caso de uso: Implementación de ejemplo de conexión y consumo de APIs REST para seguimiento y trazabilidad de muestras para SARS-COV-2 del Ministerio de Salud. [Enlace](https://github.com/jdeloshoyos/api-covid-minsal)
 - [API REST del Congreso](http://congresorest.appspot.com/): Servicio Open Source y totalmente gratuito que mapea el contenido generado por el congreso para que desarrolladores puedan construir lo que deseen.
