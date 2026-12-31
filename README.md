@@ -20,7 +20,7 @@ Seguir el siguiente formato:
 ### Servicios Públicos / Gobierno
 
 - [API Biblioteca del Congreso](http://www.leychile.cl/Consulta/legislacion_abierta_web_service) Leyes, Proyectos de Ley y Normas.
-- [API Mercado Público](http://api.mercadopublico.cl/): Todo lo que necesitas es estar conectado con los servicios de información disponibles en api.mercadopublico.cl para crear notificaciones y estar siempre actualizado de los negocios con el Estado.
+- [API Mercado Público (ChileCompra)](https://www.chilecompra.gob.cl/api/): Documentación y acceso a datos de las compras públicas, como licitaciones, órdenes de compra, compradores y proveedores.
 - ~[API División Político Administrativa](http://apis.digital.gob.cl/dpa/): Permite obtener Regiones, Provincias y Comunas.~ [DEPRECATED]
 - [API Portal ChileAtiende](https://www.chileatiende.gob.cl/desarrolladores): API del Portal de Servicios del Estado - ChileAtiende.
 - [Plataforma Ley de Lobby](https://www.leylobby.gob.cl/docs.html) La API de la plataforma Ley de Lobby implementada para el Gobierno de Chile, es la interfaz para programadores que permite integrar los contenidos de este portal en tu sitio web.
@@ -29,14 +29,13 @@ Seguir el siguiente formato:
 - ~[API Datos Peñalolen - Municipalidad de Peñalolen](http://datos.penalolen.cl/developers/): API que permite el acceso directo a los datos publicados en el sitio de datos abiertos de Peñalolén.~ [DEPRECATED]
 - ~[API Datos Providencia - Municipalidad de Providencia](http://datos.providencia.cl/developers/): API que permite el acceso directo a los datos publicados en el sitio de datos abiertos de la Municipalidad de Providencia.~ [DEPRECATED]
 - [Compras Transparentes](http://www.comprastransparentes.cl/api): Desarrollada en Falcon y Python, contiene todos los detalles de la API de Compras Transparentes que permite explorar las transacciones entre el Estado de Chile y las empresas, las cuales se efectúan a través de la plataforma de compras públicas.
-- [ChileCompra](https://www.chilecompra.cl/api/): La API (Interfaz de Programación de Aplicaciones) de Mercado Público permite a desarrolladores y empresas acceder y consumir directamente datos de las compras públicas que realizan más de 1.000 entidades del Estado a través de la plataforma mercadopublico.cl. En particular accede a datos en tiempo real sobre licitaciones, órdenes de compra, compradores y proveedores.
 - [Seguimiento de pedidos de Correos de Chile](https://github.com/josemontesp/correos-chile-npm): Módulo npm para hacer el seguimiento de uno o más pedidos de Correos de Chile.
 - [Correos Chile Tracking API](https://www.aftership.com/docs/correos-chile-tracking-api): AfterShip Restful JSON APIs and webhooks allow developers to add Correos Chile tracking function easily. Support APIs Client Libraries for PHP, Java, Node.js, Python, .NET, Ruby.
 - [Correos Chile API](https://www.easypost.com/correos-chile-api.html): EasyPost is a multi-carrier shipping solution. The EasyPost API is one integration point for 60+ carriers, including Correos Chile.
 - [FeriadosApp](https://www.feriadosapp.com/api/): API sin restricciones y costos, que contiene todos los feriados legales de Chile.
 - ~[Feriados legales de Chile](https://apis.digital.gob.cl/fl/): Esta Api te permitirá obtener los feriados legales de Chile.~ [DEPRECATED]
 - [Feriados Chile — API](https://feriados-cl.netlify.app/): Consulta feriados oficiales para Chile años 2026, 2027.
-- [Turnos de Farmacia](http://datos.gob.cl/dataset/farmacias-en-chile): URL para obtener en formato JSON el listado de farmacias del país y sus turnos nocturnos legales, directamente desde FARMANET del Ministerio de Salud.
+- [Turnos de Farmacia](https://midas.minsal.cl/farmacia_v2/WS/getLocalesTurnos.php): Listado JSON de farmacias de turno, con fecha, comuna, local y horarios de atención, del Ministerio de Salud.
 - [WS para gestión de toma de muestras](https://tomademuestras.apidocs.openagora.org/): Caso de uso: Implementación de ejemplo de conexión y consumo de APIs REST para seguimiento y trazabilidad de muestras para SARS-COV-2 del Ministerio de Salud. [Enlace](https://github.com/jdeloshoyos/api-covid-minsal)
 - [API REST del Congreso](http://congresorest.appspot.com/): Servicio Open Source y totalmente gratuito que mapea el contenido generado por el congreso para que desarrolladores puedan construir lo que deseen.
 - [Archivo Transmisiones Convención Constitucional](https://convencion.tv/api/media?limit=0): API del sitio de streaming de la Convención Constitucional. Se puede usar el parámetro `limit=0` para obtener todos los videos.
@@ -53,7 +52,7 @@ Seguir el siguiente formato:
 
 - [Indicadores económicos diarios](http://mindicador.cl/): Este es un servicio open source (web service) que entrega los principales indicadores económicos para Chile en formato JSON. Tanto los indicadores diarios como históricos para que desarrolladores puedan utilizarlos en sus aplicaciones o sitios web.
 - [Indicadores económicos Chile](https://findic.cl/): API gratuita que entrega los principales indicadores económicos de Chile en formato JSON. Entrega resúmenes diarios y resultados históricos de cada indicador para usar libremente en aplicaciones o sitios web. También genera archivos CSV estáticos diarios para descarga, con todo el histórico de cada indicador.
-- [Indicadores del Día](http://indicadoresdeldia.cl/pages/code/): Los indicadores que entregamos en el servicio, aparecen en el sitio del Banco Central de Chile (http://www.bcentral.cl/), estos datos son actualizados cada una hora y servidos en diferentes formatos como xml, json, csv y javascript.
+- [Indicadores del Día](https://api.restart.cl/indicadores): Indicadores económicos de Chile (UF, UTM, dólar, IPC y otros) del Banco Central y el SII, con acceso a la documentación de la API desde el sitio.
 - [API SBIF](http://api.sbif.cl/index.html): La API de SBIF permite obtener información de manera directa desde la base de datos del sitio web utilizando los servicios web provistos en esta plataforma.
 - [Buda.com](https://api.buda.com/): La API REST de [Buda.com](https://www.buda.com/), exchange de criptomonedas por moneda local en Chile, Colombia, Perú y Argentina. Permite el manejo de ordenes de compra/venta, abonos/retiros e información del mercado en tiempo real.
 - [BCI](https://apimarket.bci.cl/): API públicas del Banco de Crédito e Inversiones. Permite obtener información sobre cuentas, indicadores económicos, información del banco, entre otros.
@@ -70,7 +69,7 @@ Seguir el siguiente formato:
 ### Medios de Pago
 
 - [BIN Lookup](https://teriko.cl/bin-lookup): Buscador de BINs chilenos (y extranjeros) con información actualizada.
-- [Khipu](https://khipu.com/page/api-para-integradores): API REST para crear cobros y recibir pagos con Khipu.
+- [Khipu](https://docs.khipu.com/): API REST para crear cobros y recibir pagos con Khipu.
 - [Flow](https://www.flow.cl/apiFlow.php): Flow es una plataforma de pagos online que te permite pagar y recibir pagos de cualquier persona usando tarjetas de credito o débito.
 - [Kushki](https://docs.kushkipagos.com/api): Vende de forma global y recibe dinero en tu moneda local. Conecta distintos medios de pago en cada país con una sola integración.
 - [Reveniu](https://docs.reveniu.com/): Con la API Reveniu puedes gestionar el cobro de suscripciones y pagos recurrentes de la forma más rápida y ad hoc al modelo de cobros de tu negocio.
